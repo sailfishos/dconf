@@ -1,6 +1,6 @@
 Name:       dconf
 Summary:    A configuration system
-Version:    0.40.0
+Version:    51.0
 Release:    1
 License:    LGPLv2+
 URL:        https://wiki.gnome.org/Projects/dconf
@@ -64,7 +64,6 @@ touch %{buildroot}/%{_sysconfdir}/dconf/db/vendor-variant
 /sbin/ldconfig || :
 
 %files
-%defattr(-,root,root,-)
 %license COPYING
 %{_bindir}/dconf
 %{_libdir}/gio/modules/libdconfsettings.so
@@ -84,7 +83,6 @@ touch %{buildroot}/%{_sysconfdir}/dconf/db/vendor-variant
 %attr(755, root, root) %{_oneshotdir}/dconf-update
 
 %files devel
-%defattr(-,root,root,-)
 %{_includedir}/dconf
 %{_libdir}/libdconf.so
 %{_libdir}/pkgconfig/dconf.pc
